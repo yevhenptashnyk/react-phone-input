@@ -1,0 +1,28 @@
+{
+  "name": "react-phone-input-international",
+  "version": "1.0.0",
+  "description": "Phone number input with international country selector, auto-formatting, and validation. Zero dependencies beyond React.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "keywords": [
+    "react",
+    "phone-input",
+    "phone-number",
+    "country-selector",
+    "international",
+    "input",
+    "form",
+    "ui-component",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^18.0.0"
+  }
+}
